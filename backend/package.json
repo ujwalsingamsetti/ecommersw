@@ -1,0 +1,39 @@
+{
+  "name": "ecommerce-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed.js",
+    "add-products": "node add-products.js",
+    "add-indian-products": "node add-indian-products.js",
+    "add-100-products": "node add-100-products.js",
+    "update-images": "node update-product-images.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express-rate-limit": "^6.7.0",
+    "helmet": "^6.1.5",
+    "express-validator": "^6.15.0",
+    "multer": "^1.4.5-lts.1",
+    "cloudinary": "^1.37.3",
+    "nodemailer": "^6.9.1",
+    "stripe": "^12.0.0",
+    "socket.io": "^4.6.1",
+    "compression": "^1.7.4",
+    "express-mongo-sanitize": "^2.2.0",
+    "xss-clean": "^0.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3"
+  }
+}
